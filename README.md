@@ -4,17 +4,19 @@ Play a string ensemble, six solo woodwinds and eight brass sounds in [MorningDAW
 
 [**Hear the orchestra in a film score**](https://youtu.be/nKc1yXJwOVk) · [**Get MorningDAW free**](https://edu.morningdewmedia.com/get/morningdaw)
 
-## Download version 1.0.0
+<a id="download-version-100"></a>
 
-Choose one ZIP per instrument. Each ZIP includes both VST3 and CLAP. These are official mirror downloads from Morningdew Media.
+## Downloads
+
+MorningBrass for macOS is now at [1.0.1](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/tag/v1.0.1). All other downloads are at 1.0.0. Each ZIP includes both VST3 and CLAP.
 
 | Instrument | Windows x64 | macOS Universal | Linux x86-64 |
 | --- | --- | --- | --- |
 | **MorningStrings** | [ZIP · 1.24 GB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.0/morningstrings-1.0.0-windows-x64.zip) | [ZIP · 1.24 GB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.0/morningstrings-1.0.0-macos-universal.zip) | [ZIP · 1.24 GB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.0/morningstrings-1.0.0-linux-x86_64.zip) |
 | **MorningWinds** | [ZIP · 61 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.0/morningwinds-1.0.0-windows-x64.zip) | [ZIP · 122 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.0/morningwinds-1.0.0-macos-universal.zip) | [ZIP · 62 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.0/morningwinds-1.0.0-linux-x86_64.zip) |
-| **MorningBrass** | [ZIP · 104 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.0/morningbrass-1.0.0-windows-x64.zip) | [ZIP · 208 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.0/morningbrass-1.0.0-macos-universal.zip) | [ZIP · 105 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.0/morningbrass-1.0.0-linux-x86_64.zip) |
+| **MorningBrass** | [ZIP · 104 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.0/morningbrass-1.0.0-windows-x64.zip) | [1.0.1 · 208 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.1/morningbrass-1.0.1-macos-universal.zip) | [ZIP · 105 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.0/morningbrass-1.0.0-linux-x86_64.zip) |
 
-[Release files](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/tag/v1.0.0) · [SHA-256 checksums](SHA256SUMS.txt)
+[Release files](https://github.com/gelhein/MorningDAW-Free-Instruments/releases) · [SHA-256 checksums](SHA256SUMS.txt)
 
 ## Install
 
@@ -50,6 +52,6 @@ Build a brass section with trumpet, cornet, French horn, tenor trombone and tuba
 
 ## Music and licensing
 
-You can release your music royalty-free, including commercial work. Please share the [official download page](https://github.com/gelhein/MorningDAW-Free-Instruments#download-version-100) when recommending the instruments. The [Morningdew Media Freeware License](LICENSE.md) covers the plug-ins and our sounds. Third-party materials retain their own terms.
+You can release your music royalty-free, including commercial work. Please share the [official download page](https://github.com/gelhein/MorningDAW-Free-Instruments#downloads) when recommending the instruments. The [Morningdew Media Freeware License](LICENSE.md) covers the plug-ins and our sounds. Third-party materials retain their own terms.
 
 The [film-scoring demo](https://youtu.be/nKc1yXJwOVk) also features MorningPerc, a separate paid percussion instrument.
