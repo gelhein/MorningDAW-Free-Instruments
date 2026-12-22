@@ -8,11 +8,11 @@ Play a string ensemble, six solo woodwinds and eight brass sounds in [MorningDAW
 
 ## Downloads
 
-MorningStrings for macOS, MorningWinds for macOS and Linux, and MorningBrass for Windows, macOS and Linux are at [1.0.1](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/tag/v1.0.1). All other downloads are at 1.0.0. Each ZIP includes both VST3 and CLAP.
+MorningStrings and MorningWinds for macOS and Linux, and MorningBrass for Windows, macOS and Linux are at [1.0.1](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/tag/v1.0.1). All other downloads are at 1.0.0. Each ZIP includes both VST3 and CLAP.
 
 | Instrument | Windows x64 | macOS Universal | Linux x86-64 |
 | --- | --- | --- | --- |
-| **MorningStrings** | [ZIP · 1.24 GB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.0/morningstrings-1.0.0-windows-x64.zip) | [1.0.1 · 1.24 GB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.1/morningstrings-1.0.1-macos-universal.zip) | [ZIP · 1.24 GB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.0/morningstrings-1.0.0-linux-x86_64.zip) |
+| **MorningStrings** | [ZIP · 1.24 GB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.0/morningstrings-1.0.0-windows-x64.zip) | [1.0.1 · 1.24 GB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.1/morningstrings-1.0.1-macos-universal.zip) | [1.0.1 · 1.24 GB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.1/morningstrings-1.0.1-linux-x86_64.zip) |
 | **MorningWinds** | [ZIP · 61 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.0/morningwinds-1.0.0-windows-x64.zip) | [1.0.1 · 122 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.1/morningwinds-1.0.1-macos-universal.zip) | [1.0.1 · 62 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.1/morningwinds-1.0.1-linux-x86_64.zip) |
 | **MorningBrass** | [1.0.1 · 104 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.1/morningbrass-1.0.1-windows-x64.zip) | [1.0.1 · 208 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.1/morningbrass-1.0.1-macos-universal.zip) | [1.0.1 · 105 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.1/morningbrass-1.0.1-linux-x86_64.zip) |
 
