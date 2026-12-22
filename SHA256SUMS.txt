@@ -3,7 +3,7 @@ a9ba8f5c4799b5ee93f948d6135d009083940c14731aa983c0a7b108ecafef87  morningbrass-1
 75b3cf3ff16ee7572ad802e4567160175b75c51b914de68b3b10894d00595ac2  morningbrass-1.0.1-windows-x64.zip
 2cce43c84db7e41d5420ca1b5b1fd82928b662835f34a85e4e43fec0555ec8cd  morningstrings-1.0.1-linux-x86_64.zip
 c4053156ea2b2ff42f4c89c944b40eb31503cfa69e68912e376ed5891a6bae19  morningstrings-1.0.1-macos-universal.zip
-e9daeccb3d3bd40c3fe6a9bb9d1dba88c57342fb79ee5a3c5b352cf4b65a223a  morningstrings-1.0.0-windows-x64.zip
+bc42376ced0ed85ed3674e0e76f9ffcbb50680216437cfb99f7f27fa983cfa81  morningstrings-1.0.1-windows-x64.zip
 4620ccebae5712ad75439dfefabc71eaea94cef11b15a67897aaf3f99f9f0fb3  morningwinds-1.0.0-linux-x86_64.zip
 560981e9b70c38b316e1653a2c188c0ee9844729dca087f23eec4bab4dd4295c  morningwinds-1.0.1-macos-universal.zip
-05e989c8876ab3316973dc1176accd3492bc9eec1005fb274ef9ed58ee9345de  morningwinds-1.0.0-windows-x64.zip
+395718573308d19de93cda1b43937749ffc940e6fbad61a79953f849230813e1  morningwinds-1.0.1-windows-x64.zip
