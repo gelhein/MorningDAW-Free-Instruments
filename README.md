@@ -1,6 +1,6 @@
 # MorningDAW Free Instruments
 
-Play a string ensemble, six solo woodwinds and eight brass sounds in [MorningDAW](https://edu.morningdewmedia.com/pages/morningdaw/) or any compatible VST3 or CLAP host. All three instruments are free for personal and commercial productions.
+Play a recorded grand piano, a string ensemble, six solo woodwinds and eight brass sounds in [MorningDAW](https://edu.morningdewmedia.com/pages/morningdaw/) or any compatible VST3 or CLAP host. All four instruments are free for personal and commercial productions.
 
 [**Hear the orchestra in a film score**](https://youtu.be/nKc1yXJwOVk) · [**Get MorningDAW free**](https://edu.morningdewmedia.com/get/morningdaw)
 
@@ -8,10 +8,11 @@ Play a string ensemble, six solo woodwinds and eight brass sounds in [MorningDAW
 
 ## Downloads
 
-[Version 1.0.1](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/tag/v1.0.1) is available for all three instruments on Windows, macOS and Linux. Each ZIP includes both VST3 and CLAP.
+[MorningGrand 2.0.0](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/tag/v2.0.0) is available for macOS and Linux. [Version 1.0.1](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/tag/v1.0.1) of the other three instruments is available for Windows, macOS and Linux. Each ZIP includes both VST3 and CLAP.
 
 | Instrument | Windows x64 | macOS Universal | Linux x86-64 |
 | --- | --- | --- | --- |
+| **MorningGrand** | Coming soon | [2.0.0 · 362 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v2.0.0/morninggrand-2.0.0-macos-universal.zip) | [2.0.0 · 353 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v2.0.0/morninggrand-2.0.0-linux-x86_64.zip) |
 | **MorningStrings** | [1.0.1 · 1.24 GB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.1/morningstrings-1.0.1-windows-x64.zip) | [1.0.1 · 1.24 GB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.1/morningstrings-1.0.1-macos-universal.zip) | [1.0.1 · 1.24 GB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.1/morningstrings-1.0.1-linux-x86_64.zip) |
 | **MorningWinds** | [1.0.1 · 61 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.1/morningwinds-1.0.1-windows-x64.zip) | [1.0.1 · 122 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.1/morningwinds-1.0.1-macos-universal.zip) | [1.0.1 · 62 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.1/morningwinds-1.0.1-linux-x86_64.zip) |
 | **MorningBrass** | [1.0.1 · 104 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.1/morningbrass-1.0.1-windows-x64.zip) | [1.0.1 · 208 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.1/morningbrass-1.0.1-macos-universal.zip) | [1.0.1 · 105 MB](https://github.com/gelhein/MorningDAW-Free-Instruments/releases/download/v1.0.1/morningbrass-1.0.1-linux-x86_64.zip) |
@@ -31,6 +32,14 @@ Extract the ZIP. Copy the `.clap` file to `~/.clap/` or the whole `.vst3` folder
 ### Other hosts on Windows and macOS
 
 Extract the ZIP and follow the folder instructions in `INSTALL.txt`. Rescan plug-ins in your host. Either format contains the complete instrument.
+
+## MorningGrand
+
+Start with Morning Grand, a recorded grand piano in 16 velocity layers. Set the level of the key and pedal noises, or turn each one off. Six modelled instruments are also included: Concert D, Studio Grand, Upright, Felt Piano, Tine EP and Concert Harp. Includes 36 presets.
+
+![MorningGrand controls and keyboard with the Morning Grand piano](MorningGrand.png)
+
+Morning Grand uses the [Salamander Grand Piano V3](https://github.com/sfzinstruments/SalamanderGrandPiano) by Alexander Holm, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) and adapted for MorningGrand.
 
 ## MorningStrings
 
